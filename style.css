@@ -230,17 +230,22 @@ header {
 
 .projects-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    grid-template-columns: 1fr;
     gap: 25px;
     margin-top: 40px;
+    width: 100%;
+    box-sizing: border-box;
 }
 
-.project-card {
-    background: #151e32;
-    padding: 30px;
-    border: 1px solid #263957;
-    border-radius: 12px;
-    transition: 0.3s;
+.project-card span {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.project-card .contact-btn {
+    display: inline-block;
+    margin-top: 10px;
 }
 
 .project-card:hover {
@@ -390,15 +395,6 @@ footer {
     border-right: 3px solid #00aaff;
     padding-right: 5px;
 }
-.projects-container {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 25px;
-    margin-top: 40px;
-    width: 100%;
-    box-sizing: border-box;
-}
-
 .project-card {
     background: #151e32;
     padding: 30px;
@@ -412,15 +408,4 @@ footer {
 .project-card:hover {
     border-color: #00aaff;
     transform: translateY(-5px);
-}
-
-.project-card span {
-    display: block;
-    margin-top: 20px;
-    margin-bottom: 15px;
-}
-
-.project-card .contact-btn {
-    display: inline-block;
-    margin-top: 10px;
 }
